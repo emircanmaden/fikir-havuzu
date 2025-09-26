@@ -1,0 +1,22 @@
+using System;
+
+namespace Fikir.Domain.Entities
+{
+	public class RequestLog
+	{
+		public Guid Id { get; set; }
+		public DateTime CreatedAt { get; set; }
+		public Guid? UserId { get; set; }
+		public string? UserEmail { get; set; }
+		public string Method { get; set; } = string.Empty;
+		public string Path { get; set; } = string.Empty;
+		public int StatusCode { get; set; }
+		public long DurationMs { get; set; }
+		public string? IpAddress { get; set; }
+		public string? UserAgent { get; set; }
+		public string? RequestBody { get; set; }
+		public string? ResponseBody { get; set; }
+	}
+}
+
+

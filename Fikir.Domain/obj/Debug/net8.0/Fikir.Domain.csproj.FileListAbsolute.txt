@@ -1,0 +1,22 @@
+C:\Users\emirc\OneDrive\Masaüstü\fikir\Fikir.Domain\bin\Debug\net8.0\Fikir.Domain.deps.json
+C:\Users\emirc\OneDrive\Masaüstü\fikir\Fikir.Domain\bin\Debug\net8.0\Fikir.Domain.dll
+C:\Users\emirc\OneDrive\Masaüstü\fikir\Fikir.Domain\bin\Debug\net8.0\Fikir.Domain.pdb
+C:\Users\emirc\OneDrive\Masaüstü\fikir\Fikir.Domain\obj\Debug\net8.0\Fikir.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\emirc\OneDrive\Masaüstü\fikir\Fikir.Domain\obj\Debug\net8.0\Fikir.Domain.AssemblyInfoInputs.cache
+C:\Users\emirc\OneDrive\Masaüstü\fikir\Fikir.Domain\obj\Debug\net8.0\Fikir.Domain.AssemblyInfo.cs
+C:\Users\emirc\OneDrive\Masaüstü\fikir\Fikir.Domain\obj\Debug\net8.0\Fikir.Domain.csproj.CoreCompileInputs.cache
+C:\Users\emirc\OneDrive\Masaüstü\fikir\Fikir.Domain\obj\Debug\net8.0\Fikir.Domain.dll
+C:\Users\emirc\OneDrive\Masaüstü\fikir\Fikir.Domain\obj\Debug\net8.0\refint\Fikir.Domain.dll
+C:\Users\emirc\OneDrive\Masaüstü\fikir\Fikir.Domain\obj\Debug\net8.0\Fikir.Domain.pdb
+C:\Users\emirc\OneDrive\Masaüstü\fikir\Fikir.Domain\obj\Debug\net8.0\ref\Fikir.Domain.dll
+C:\Users\emirc\OneDrive\Masaüstü\Fikir Havuzu\Fikir.Domain\bin\Debug\net8.0\Fikir.Domain.deps.json
+C:\Users\emirc\OneDrive\Masaüstü\Fikir Havuzu\Fikir.Domain\bin\Debug\net8.0\Fikir.Domain.dll
+C:\Users\emirc\OneDrive\Masaüstü\Fikir Havuzu\Fikir.Domain\bin\Debug\net8.0\Fikir.Domain.pdb
+C:\Users\emirc\OneDrive\Masaüstü\Fikir Havuzu\Fikir.Domain\obj\Debug\net8.0\Fikir.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\emirc\OneDrive\Masaüstü\Fikir Havuzu\Fikir.Domain\obj\Debug\net8.0\Fikir.Domain.AssemblyInfoInputs.cache
+C:\Users\emirc\OneDrive\Masaüstü\Fikir Havuzu\Fikir.Domain\obj\Debug\net8.0\Fikir.Domain.AssemblyInfo.cs
+C:\Users\emirc\OneDrive\Masaüstü\Fikir Havuzu\Fikir.Domain\obj\Debug\net8.0\Fikir.Domain.csproj.CoreCompileInputs.cache
+C:\Users\emirc\OneDrive\Masaüstü\Fikir Havuzu\Fikir.Domain\obj\Debug\net8.0\Fikir.Domain.dll
+C:\Users\emirc\OneDrive\Masaüstü\Fikir Havuzu\Fikir.Domain\obj\Debug\net8.0\refint\Fikir.Domain.dll
+C:\Users\emirc\OneDrive\Masaüstü\Fikir Havuzu\Fikir.Domain\obj\Debug\net8.0\Fikir.Domain.pdb
+C:\Users\emirc\OneDrive\Masaüstü\Fikir Havuzu\Fikir.Domain\obj\Debug\net8.0\ref\Fikir.Domain.dll

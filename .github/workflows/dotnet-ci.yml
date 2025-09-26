@@ -1,0 +1,37 @@
+name: .NET CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  build-test:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            8.0.x
+
+      - name: Restore
+        run: dotnet restore Fikir.sln
+
+      - name: Build
+        run: dotnet build Fikir.sln --configuration Release --no-restore
+
+      - name: Run tests
+        run: dotnet test Fikir.sln --no-build --configuration Release --collect:"XPlat Code Coverage"
+
+      - name: EF Core migration check
+        run: |
+          dotnet tool install --global dotnet-ef --version 8.*
+          echo "Veritabanı şeması kaynak ile uyum kontrolü"
+          dotnet ef migrations list --project Fikir.Persistence/Fikir.Persistence.csproj --startup-project Fikir.Api/Fikir.Api.csproj | findstr /C:"(No migrations were found)" /C:"AddAuditEntries" /C:"AddRequestLogs"
+
+

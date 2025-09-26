@@ -1,0 +1,30 @@
+C:\Users\emirc\OneDrive\Masaüstü\fikir\Fikir.Application\bin\Debug\net8.0\Fikir.Application.deps.json
+C:\Users\emirc\OneDrive\Masaüstü\fikir\Fikir.Application\bin\Debug\net8.0\Fikir.Application.dll
+C:\Users\emirc\OneDrive\Masaüstü\fikir\Fikir.Application\bin\Debug\net8.0\Fikir.Application.pdb
+C:\Users\emirc\OneDrive\Masaüstü\fikir\Fikir.Application\bin\Debug\net8.0\Fikir.Domain.dll
+C:\Users\emirc\OneDrive\Masaüstü\fikir\Fikir.Application\bin\Debug\net8.0\Fikir.Domain.pdb
+C:\Users\emirc\OneDrive\Masaüstü\fikir\Fikir.Application\obj\Debug\net8.0\Fikir.Application.csproj.AssemblyReference.cache
+C:\Users\emirc\OneDrive\Masaüstü\fikir\Fikir.Application\obj\Debug\net8.0\Fikir.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\emirc\OneDrive\Masaüstü\fikir\Fikir.Application\obj\Debug\net8.0\Fikir.Application.AssemblyInfoInputs.cache
+C:\Users\emirc\OneDrive\Masaüstü\fikir\Fikir.Application\obj\Debug\net8.0\Fikir.Application.AssemblyInfo.cs
+C:\Users\emirc\OneDrive\Masaüstü\fikir\Fikir.Application\obj\Debug\net8.0\Fikir.Application.csproj.CoreCompileInputs.cache
+C:\Users\emirc\OneDrive\Masaüstü\fikir\Fikir.Application\obj\Debug\net8.0\Fikir.Ap.B00A2F7B.Up2Date
+C:\Users\emirc\OneDrive\Masaüstü\fikir\Fikir.Application\obj\Debug\net8.0\Fikir.Application.dll
+C:\Users\emirc\OneDrive\Masaüstü\fikir\Fikir.Application\obj\Debug\net8.0\refint\Fikir.Application.dll
+C:\Users\emirc\OneDrive\Masaüstü\fikir\Fikir.Application\obj\Debug\net8.0\Fikir.Application.pdb
+C:\Users\emirc\OneDrive\Masaüstü\fikir\Fikir.Application\obj\Debug\net8.0\ref\Fikir.Application.dll
+C:\Users\emirc\OneDrive\Masaüstü\Fikir Havuzu\Fikir.Application\bin\Debug\net8.0\Fikir.Application.deps.json
+C:\Users\emirc\OneDrive\Masaüstü\Fikir Havuzu\Fikir.Application\bin\Debug\net8.0\Fikir.Application.dll
+C:\Users\emirc\OneDrive\Masaüstü\Fikir Havuzu\Fikir.Application\bin\Debug\net8.0\Fikir.Application.pdb
+C:\Users\emirc\OneDrive\Masaüstü\Fikir Havuzu\Fikir.Application\bin\Debug\net8.0\Fikir.Domain.dll
+C:\Users\emirc\OneDrive\Masaüstü\Fikir Havuzu\Fikir.Application\bin\Debug\net8.0\Fikir.Domain.pdb
+C:\Users\emirc\OneDrive\Masaüstü\Fikir Havuzu\Fikir.Application\obj\Debug\net8.0\Fikir.Application.csproj.AssemblyReference.cache
+C:\Users\emirc\OneDrive\Masaüstü\Fikir Havuzu\Fikir.Application\obj\Debug\net8.0\Fikir.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\emirc\OneDrive\Masaüstü\Fikir Havuzu\Fikir.Application\obj\Debug\net8.0\Fikir.Application.AssemblyInfoInputs.cache
+C:\Users\emirc\OneDrive\Masaüstü\Fikir Havuzu\Fikir.Application\obj\Debug\net8.0\Fikir.Application.AssemblyInfo.cs
+C:\Users\emirc\OneDrive\Masaüstü\Fikir Havuzu\Fikir.Application\obj\Debug\net8.0\Fikir.Application.csproj.CoreCompileInputs.cache
+C:\Users\emirc\OneDrive\Masaüstü\Fikir Havuzu\Fikir.Application\obj\Debug\net8.0\Fikir.Ap.B00A2F7B.Up2Date
+C:\Users\emirc\OneDrive\Masaüstü\Fikir Havuzu\Fikir.Application\obj\Debug\net8.0\Fikir.Application.dll
+C:\Users\emirc\OneDrive\Masaüstü\Fikir Havuzu\Fikir.Application\obj\Debug\net8.0\refint\Fikir.Application.dll
+C:\Users\emirc\OneDrive\Masaüstü\Fikir Havuzu\Fikir.Application\obj\Debug\net8.0\Fikir.Application.pdb
+C:\Users\emirc\OneDrive\Masaüstü\Fikir Havuzu\Fikir.Application\obj\Debug\net8.0\ref\Fikir.Application.dll
